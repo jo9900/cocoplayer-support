@@ -40,7 +40,9 @@ You agree not to use the App for content you do not have the right to possess or
 
 ## 4. Subscriptions
 
-Some features require a paid subscription ("CocoPlayer Pro").
+The App is offered as an auto-renewing subscription. Using the App requires an active
+subscription (or an active free trial); there is no separate free tier. Files you have
+already imported remain retrievable and exportable without a subscription.
 
 - A free trial period may be offered to new subscribers. Trial eligibility is determined by
   Apple and is generally limited to one trial per Apple Account per subscription group.
