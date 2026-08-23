@@ -65,8 +65,7 @@ items in a private folder.
 
 If you add a Home Screen widget, it may display titles and thumbnails of recent items.
 
-- Items stored in the private folder are never shown in a widget; a lock indicator is shown
-  instead.
+- Items stored in the private folder are never shown in a widget.
 - Widget content is rendered on your device and is not transmitted anywhere.
 
 Please note that anyone who can see your Home Screen can see widget content, so consider
@@ -100,8 +99,7 @@ would with any media on your device.
 ## 10. Changes to this policy
 
 We may update this policy when the App changes or when required by law. When we do, we will
-update the effective date and version number at the top of this document, and, where the
-change is significant, we will note it in the App's release notes.
+update the effective date and version number at the top of this document.
 
 Continued use of the App after an update takes effect indicates that you accept the revised
 policy. If you do not accept it, please stop using the App.

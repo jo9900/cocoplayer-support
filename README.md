@@ -61,7 +61,7 @@ Refunds are handled by Apple, at [reportaproblem.apple.com](https://reportaprobl
 ## Legal
 
 - [Privacy Policy](legal/privacy.md)
-- [Terms of Use](legal/terms.md)
+- [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (Apple's standard licence)
 
 ---
 
@@ -114,7 +114,7 @@ MP4 / M4V / MOV — iOS がネイティブでデコードできる形式です�
 ### 法務
 
 - [プライバシーポリシー](legal/privacy.ja.md)
-- [利用規約](legal/terms.ja.md)
+- [利用規約](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)（Apple 標準ライセンス）
 
 ---
 
@@ -162,4 +162,4 @@ MP4、M4V、MOV —— iOS 原生解碼的格式。播放順暢，也省電。
 ### 法務
 
 - [隱私政策](legal/privacy.zh-Hant.md)
-- [使用條款](legal/terms.zh-Hant.md)
+- [使用條款](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)（Apple 標準授權）
