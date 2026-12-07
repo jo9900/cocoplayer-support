@@ -75,7 +75,7 @@ Refunds are handled by Apple, at [reportaproblem.apple.com](https://reportaprobl
 
 ## Legal
 
-- [Privacy Policy](legal/privacy.md)
+- [Privacy Policy](legal/privacy.md) · [Política de privacidad](legal/privacy.es.md) · [Політика конфіденційності](legal/privacy.uk.md)
 - [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (Apple's standard licence)
 
 ---

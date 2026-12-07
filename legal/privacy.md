@@ -4,7 +4,7 @@
 **Policy revision:** 1.1
 **Contact:** adeliaehd85512b@gmail.com
 
-Other languages: [日本語](privacy.ja.md) · [繁體中文](privacy.zh-Hant.md)
+Other languages: [日本語](privacy.ja.md) · [繁體中文](privacy.zh-Hant.md) · [Español](privacy.es.md) · [Українська](privacy.uk.md)
 
 ---
 

@@ -4,7 +4,7 @@
 **政策修訂版本：** 1.1
 **聯絡信箱：** adeliaehd85512b@gmail.com
 
-其他語言：[English](privacy.md) · [日本語](privacy.ja.md)
+其他語言：[English](privacy.md) · [日本語](privacy.ja.md) · [Español](privacy.es.md) · [Українська](privacy.uk.md)
 
 ---
 

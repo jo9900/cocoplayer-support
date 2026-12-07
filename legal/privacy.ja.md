@@ -4,7 +4,7 @@
 **ポリシー改訂番号:** 1.1
 **連絡先:** adeliaehd85512b@gmail.com
 
-他の言語: [English](privacy.md) · [繁體中文](privacy.zh-Hant.md)
+他の言語: [English](privacy.md) · [繁體中文](privacy.zh-Hant.md) · [Español](privacy.es.md) · [Українська](privacy.uk.md)
 
 ---
 
