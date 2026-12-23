@@ -1,7 +1,7 @@
 # CocoPlayer — Política de privacidad
 
-**Fecha de entrada en vigor:** 2026-09-05
-**Revisión de la política:** 1.1
+**Fecha de entrada en vigor:** 2026-12-23
+**Revisión de la política:** 1.2
 **Contacto:** adeliaehd85512b@gmail.com
 
 Otros idiomas: [English](privacy.md) · [日本語](privacy.ja.md) · [繁體中文](privacy.zh-Hant.md) · [Українська](privacy.uk.md)
@@ -15,6 +15,8 @@ Esta es una traducción de la versión en inglés. Si hay alguna diferencia entr
 CocoPlayer («la App») está desarrollada y mantenida por un desarrollador independiente. Esta
 política explica cómo trata la App tu información. Léela antes de usar la App. Si algo no
 está claro, escríbenos a la dirección indicada arriba.
+
+Esta política se aplica a CocoPlayer en el iPhone y en el Mac.
 
 Esta política describe la App tal como es en la fecha de entrada en vigor indicada arriba.
 Las funciones pueden cambiar en futuras versiones; consulta la
@@ -42,51 +44,35 @@ dispositivo.
 - La App no los sube ni hace copias de seguridad de ellos en nuestros sistemas, ni los
   comparte con nosotros.
 - No tenemos ninguna forma de verlos, indexarlos ni recuperarlos.
-- Eliminar la App de tu dispositivo elimina los archivos que guardó, según cómo gestione iOS
-  la eliminación de apps y las copias de seguridad del dispositivo que hayas configurado a
-  través de Apple.
+- En el iPhone, eliminar la App elimina los archivos que guardó, según cómo gestione iOS la eliminación de apps y las copias de seguridad del dispositivo que hayas configurado a través de Apple.
+- En el Mac, al quitar la App, sus vídeos almacenados pueden eliminarse o quedarse en el Mac, según cómo lo haga macOS: exporta primero lo que quieras conservar y, si quieres que tus vídeos desaparezcan del Mac, elimínalos antes en la App.
 
-La App excluye de las copias de seguridad del dispositivo los archivos de vídeo que importa.
-Conserva tus archivos originales o exporta una copia antes de eliminar la App o cambiar de
-dispositivo. Las copias de seguridad del dispositivo y las copias que guardes en iCloud u
-otro servicio las gestiona ese servicio según sus propias condiciones.
+La App excluye de las copias de seguridad del dispositivo los archivos de vídeo que importa. En el Mac, los vídeos importados no se incluyen en las copias de seguridad de Time Machine. Conserva tus archivos originales o exporta una copia antes de eliminar la App o cambiar de dispositivo. Las copias de seguridad del dispositivo y las copias que guardes en iCloud u otro servicio las gestiona ese servicio según sus propias condiciones.
 
 ## 4. Subtítulos generados en tu dispositivo
 
-En los dispositivos y los idiomas compatibles, la App puede generar subtítulos a partir de la
-pista de audio de un vídeo y traducirlos. Estas funciones requieren iOS 26 o posterior.
+En los dispositivos y los idiomas compatibles, la App puede generar subtítulos a partir de la pista de audio de un vídeo y traducirlos. Estas funciones requieren iOS 26 o macOS 26, o versiones posteriores.
 
 - La transcripción y la traducción usan frameworks de Apple que funcionan en el dispositivo.
   El audio y el texto de los subtítulos se procesan en tu dispositivo y no se nos envían.
-- Los recursos de voz y traducción necesarios deben estar disponibles en tu dispositivo.
-  Si faltan, iOS puede descargarlos de Apple mediante una conexión a la red.
+- Los recursos de voz y traducción necesarios deben estar disponibles en tu dispositivo. Si faltan, el sistema puede descargarlos de Apple mediante una conexión a la red.
 - La App no solicita acceso al micrófono. Solo lee el audio que ya contienen los archivos
   que has importado.
 
-## 5. Espacio privado
+## 5. Listas privadas
 
-Puedes mover vídeos al Espacio privado y organizarlos en carpetas dentro de ese espacio.
-Para abrir el Espacio privado es necesaria la autenticación del dispositivo con Face ID,
-Touch ID o el código del iPhone. El acceso termina cuando sales del Espacio privado o la App
-deja de estar activa.
+Puedes hacer privada una lista. Para ver las listas privadas es necesaria la autenticación del dispositivo con Face ID o Touch ID, el código del iPhone o la contraseña de inicio de sesión del Mac. En el iPhone, se bloquean de nuevo cuando sales de la App o tocas el botón de bloqueo. En el Mac, se bloquean cuando el Mac entra en reposo o se bloquea la pantalla, cuando cierras la ventana de la App o cuando eliges Bloquear.
 
-- La comparación biométrica la realiza iOS. La App solo recibe un resultado de éxito o error
-  y nunca recibe ni guarda tus datos biométricos.
-- La App usa la autenticación del dispositivo y la protección de datos local de Apple. La
-  autenticación y el código del dispositivo los gestiona iOS.
-- El contenido privado se excluye de la búsqueda global, de los widgets de la pantalla de
-  inicio y de los recuentos públicos de la biblioteca. La App oculta el contenido privado en
-  el selector de apps.
-- No podemos desbloquear el contenido privado en tu nombre. Cuando termina una suscripción,
-  puedes seguir accediendo al contenido privado existente y sacarlo del Espacio privado,
-  siempre con la autenticación del dispositivo.
+- La comparación biométrica la realiza el sistema (iOS o macOS). La App solo recibe un resultado de éxito o error y nunca recibe ni guarda tus datos biométricos.
+- La App usa la autenticación del dispositivo y la protección de datos local de Apple. La autenticación, el código del dispositivo y la contraseña de inicio de sesión los gestiona el sistema.
+- Mientras las listas privadas están bloqueadas, sus nombres y vídeos no aparecen en la búsqueda, en los widgets de la pantalla de inicio ni en el número de vídeos. En el iPhone, la App oculta el contenido privado en el selector de apps.
+- No podemos desbloquear el contenido privado en tu nombre. Cuando termina una suscripción, puedes seguir desbloqueando las listas privadas, exportar y eliminar sus vídeos y hacerlos públicos, siempre con la autenticación del dispositivo. La clave de los vídeos privados no sale de este dispositivo y no se puede transferir a otro.
 
-## 6. Widgets
+## 6. Widgets (iPhone)
 
-Si añades un widget a la pantalla de inicio, puede mostrar títulos y miniaturas de elementos
-recientes.
+En el iPhone, si añades un widget a la pantalla de inicio, puede mostrar títulos y miniaturas de elementos recientes. La versión para Mac no tiene widget.
 
-- Los elementos guardados en el Espacio privado nunca se muestran en un widget.
+- Los vídeos de las listas privadas nunca se muestran en un widget.
 - El contenido de los widgets se genera en tu dispositivo y no se transmite a ningún sitio.
 
 Ten en cuenta que cualquier persona que vea tu pantalla de inicio puede ver el contenido de
@@ -110,9 +96,7 @@ Apple vende y procesa las suscripciones a través del App Store.
 La versión actual de la App no contiene ningún SDK de análisis, ningún SDK de publicidad ni
 ningún SDK de informes de fallos operado por nosotros.
 
-Si has activado la opción de compartir análisis con los desarrolladores en los ajustes de
-iOS, Apple puede proporcionarnos estadísticas agregadas que no te identifican. Tú controlas
-esa opción en los Ajustes de iOS y puedes desactivarla en cualquier momento.
+Si has activado la opción de compartir análisis con los desarrolladores en Ajustes del iPhone o en Ajustes del Sistema del Mac, Apple puede proporcionarnos estadísticas agregadas que no te identifican. Tú controlas esa opción ahí y puedes desactivarla en cualquier momento.
 
 ## 9. Menores
 
